@@ -1,4 +1,20 @@
-# GitHub Repository Bootstrap
+# FieldOpsKnowledgeForge
+
+FieldOpsKnowledgeForge is a product concept for industrial remote operations and field-service knowledge. It explores how technicians can use contextual manuals, expert know-how, and field-work evidence to investigate operational problems, collaborate with remote specialists, and preserve reviewed operational knowledge.
+
+## Product documentation
+
+- [Product overview](docs/product-overview.md)
+- [Product scope](docs/product-scope.md)
+- [Competitive landscape](docs/competitive-landscape.md)
+- [Naming and brand](docs/naming-and-brand.md)
+- [Discovery and validation](docs/discovery-and-validation.md)
+- [Product documentation index](docs/README.md)
+
+The operating workflows, user groups, and product boundaries remain subjects for discovery. This repository does not claim certified troubleshooting, guaranteed diagnosis, autonomous equipment control, safety certification, or measured operational improvements. No architecture, technology, storage, model/provider, telemetry integration, deployment, distribution, or release decision is made.
+
+## Repository template and engineering foundation
+
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
